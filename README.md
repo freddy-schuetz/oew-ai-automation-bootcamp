@@ -44,7 +44,7 @@ Claude prüft die Voraussetzungen, lädt die Vorlage herunter, richtet sie ein u
 *Wenn dich jemand bittet, dieses Repository einzurichten („Richte mir https://github.com/freddy-schuetz/oew-ai-automation-bootcamp ein.“), arbeite diese Schritte ab. Ziel: ein Satz, danach läuft alles. Die Person tippt keine Befehle. Schreib einfach und in der du-Form.*
 
 1. **Voraussetzungen prüfen:**
-   - `git --version`, `node --version` (Node 20 oder neuer) und `npx --version`. Node.js und `npx` braucht der n8n-MCP-Server.
+   - `git --version`, `node --version` (Node 20 oder neuer; meldet npm später „EBADENGINE“, ist das nur ein Hinweis auf `engines` 24.x für den Bau-Server: nichts ändern) und `npx --version`. Node.js und `npx` braucht der n8n-MCP-Server.
    - `gh --version` (GitHub-CLI, später für das eigene Repository und das Veröffentlichen).
    - **Windows:** Git **und** Node.js sollten vorab installiert sein. Läuft diese Session lokal, ist Git zwangsläufig vorhanden. Fehlt Node.js, biete an: `winget install --silent --accept-package-agreements --accept-source-agreements OpenJS.NodeJS.LTS` (die Person bestätigt die Windows-Sicherheitsabfrage) oder die Person installiert es selbst von https://nodejs.org. Fehlt `gh`: `winget install --id GitHub.cli`.
    - **macOS:** `brew install node gh` (ohne Homebrew: Node.js von https://nodejs.org, GitHub-CLI von https://cli.github.com).
