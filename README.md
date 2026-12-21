@@ -179,7 +179,7 @@ Sag **„Stell mein Frontend online.“** Claude veröffentlicht die Oberfläche
 
 Dafür nötig: dein **GitHub-Konto** mit einmaligem Login über die GitHub-CLI (`gh auth login`, Claude führt dich durch) und einmal das **Bootcamp-Passwort** aus dem Zugangsbereich. Deine Keys kommen nie ins Repository.
 
-> ⚠️ **Offener KI-Proxy:** Der optionale KI-Chat (`frontend-starter/app/api/chat/route.ts`) leitet jede Anfrage ohne Login und ohne Limit an Anthropic weiter. Lokal ist das mit einem **eigenen** `ANTHROPIC_API_KEY` in `.env.local` in Ordnung. Veröffentlichst du die App mit `ANTHROPIC_API_KEY`, kann jede Person, die die Adresse kennt, deinen Schlüssel über die App nutzen. Deshalb beim Veröffentlichen **keinen** `ANTHROPIC_API_KEY` mitgeben. Der Bootcamp-KI-Schlüssel ist nur für n8n (Credential „Anthropic“), nie im Frontend, auch nicht lokal. KI-Funktionen für öffentliche Apps laufen besser über einen n8n-Workflow.
+> ⚠️ **Offener KI-Proxy:** Der optionale KI-Chat (`frontend-starter/app/api/chat/route.ts`) leitet Anfragen ohne Login an Anthropic weiter. Er ist deshalb standardmäßig aus und läuft nur mit `CHAT_ENABLED=true`, die eingebauten Grenzen dämpfen Missbrauch nur. Lokal ist das mit einem **eigenen** `ANTHROPIC_API_KEY` in `.env.local` in Ordnung. Veröffentlichst du die App mit `ANTHROPIC_API_KEY` und `CHAT_ENABLED=true`, kann jede Person, die die Adresse kennt, deinen Schlüssel über die App nutzen. Deshalb beim Veröffentlichen ohne Schutz (Login, Zugangscode) **weder** `ANTHROPIC_API_KEY` **noch** `CHAT_ENABLED=true` mitgeben. Der Bootcamp-KI-Schlüssel ist nur für n8n (Credential „Anthropic“), nie im Frontend, auch nicht lokal. KI-Funktionen für öffentliche Apps laufen besser über einen n8n-Workflow.
 
 ---
 
